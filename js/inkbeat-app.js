@@ -10,7 +10,7 @@
     linux: `${REL}/latest/download/InkBeat-Setup-Linux.run`,
     all: REL
   };
-  const FALLBACK_VERSION = '3.14.5';
+  const FALLBACK_VERSION = '3.15.0';
   const TXT = {
     uk: {
       win: 'Завантажити для Windows', mac: 'Завантажити для macOS', linux: 'Завантажити для Linux', other: 'Завантажити InkBeat',
