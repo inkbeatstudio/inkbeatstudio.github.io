@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Документація InkBeat — що вміє програма і як нею користуватися</title>
+    <meta name="description" content="Документація InkBeat: розбір пісні на доріжки й MIDI, редактор, звуки й жанрові набори, лончпад, бітбокс-студія, студія пісень, зведення, мастеринг, відео, експертиза, модулі й налаштування." />
+    <link rel="canonical" href="https://inkbeatstudio.github.io/pages/docs.html" />
+    <meta property="og:title" content="Документація InkBeat" />
+    <meta property="og:description" content="Розбір пісні на доріжки й MIDI, біти з нуля, запис вокалу, зведення, мастеринг, відео, аудіоекспертиза й реставрація звуку. Windows, macOS, Linux." />
+    <meta property="og:url" content="https://inkbeatstudio.github.io/pages/app.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://inkbeatstudio.github.io/public/app/og-app.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="InkBeat — безкоштовна програма для створення музики" />
+    <meta name="twitter:description" content="Розбір пісні на доріжки й MIDI, біти з нуля, запис вокалу, зведення, мастеринг, відео, аудіоекспертиза й реставрація звуку." />
+    <meta name="twitter:image" content="https://inkbeatstudio.github.io/public/app/og-app.jpg" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="../public/favicon-optimized.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/app.css" />
+    <link rel="stylesheet" href="../css/docs.css" />
+  </head>
+  <body class="ap-body dc-body">
+    <nav id="navbar">
+      <div class="nav-inner">
+        <a href="../index.html" class="nav-logo gradient-text">INKBEAT</a>
+        <div class="nav-links">
+          <a href="../index.html" data-i18n="nav.home">Головна</a>
+          <a href="about.html" data-i18n="nav.about">Про мене</a>
+          <a href="discography.html" data-i18n="nav.discography">Дискографія</a>
+          <a href="contact.html" data-i18n="nav.contact">Контакти</a>
+        </div>
+        <div class="nav-right">
+          <div class="lang-btn">
+            <span class="lang-ua lang-toggle active" data-lang="uk">UA</span>
+            <span class="lang-sep">|</span>
+            <span class="lang-en lang-toggle" data-lang="en">EN</span>
+          </div>
+          <a href="master/index.html" class="nav-order nav-master"
+            ><span class="nav-master-dot"></span
+            ><span data-i18n="nav.master">Інструменти</span></a
+          ><a class="nav-order nav-app" href="app.html"><span class="nav-master-dot"></span
+            ><span data-i18n="nav.app">Застосунок</span></a>
+        </div>
+        <button class="burger">
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu">
+      <button class="mobile-close">
+        <svg
+          width="28"
+          height="28"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <a href="../index.html" data-i18n="nav.home">Головна</a>
+      <a href="about.html" data-i18n="nav.about">Про мене</a>
+      <a href="discography.html" data-i18n="nav.discography">Дискографія</a>
+      <a href="contact.html" data-i18n="nav.contact">Контакти</a>
+      <a href="master/index.html" class="nav-master" data-i18n="nav.master"
+        >Інструменти</a
+      >
+      <a class="nav-app" data-i18n="nav.app" href="app.html">Застосунок</a>
+      <div class="mobile-lang-switch">
+        <span class="lang-ua lang-toggle active" data-lang="uk">UA</span>
+        <span class="lang-sep">|</span>
+        <span class="lang-en lang-toggle" data-lang="en">EN</span>
+      </div>
+    </div>
+
+
+
+  <main class="dc">
+    <div class="dc-wrap" data-lang-block="uk"><aside class="dc-side"><div class="dc-side-in"><div class="dc-search"><input type="search" placeholder="Пошук у документації…" data-search /></div><div class="dc-toc-h">Зміст</div><ol class="dc-toc"><li><a href="#start" data-toc="start"><span>01</span>Початок роботи</a></li><li><a href="#home" data-toc="home"><span>02</span>Головний екран</a></li><li><a href="#split" data-toc="split"><span>03</span>Розбір пісні на доріжки й ноти</a></li><li><a href="#editor" data-toc="editor"><span>04</span>Редактор проєкту</a></li><li><a href="#notes" data-toc="notes"><span>05</span>Ноти, гармонія й аранжування</a></li><li><a href="#sounds" data-toc="sounds"><span>06</span>Звуки, семпли й жанрові набори</a></li><li><a href="#launchpad" data-toc="launchpad"><span>07</span>Лончпад</a></li><li><a href="#beatbox" data-toc="beatbox"><span>08</span>Бітбокс-студія і лупстанція</a></li><li><a href="#song" data-toc="song"><span>09</span>Студія пісень і пісня з одного рядка</a></li><li><a href="#vocal" data-toc="vocal"><span>10</span>Запис і вокал</a></li><li><a href="#mix" data-toc="mix"><span>11</span>Зведення</a></li><li><a href="#master" data-toc="master"><span>12</span>Мастеринг і експорт</a></li><li><a href="#video" data-toc="video"><span>13</span>Відеостудія</a></li><li><a href="#forensic" data-toc="forensic"><span>14</span>Експертиза, реставрація й шумоприбирання</a></li><li><a href="#ui" data-toc="ui"><span>15</span>Вікна, вкладки й гарячі клавіші</a></li><li><a href="#modules" data-toc="modules"><span>16</span>Налаштування й додаткові модулі</a></li><li><a href="#privacy" data-toc="privacy"><span>17</span>Конфіденційність і ліцензії</a></li></ol><a class="dc-dl" href="app.html#download">Завантажити InkBeat</a><a class="dc-back" href="app.html">← До сторінки застосунку</a></div></aside><article class="dc-main"><header class="dc-head"><span class="dc-badge">InkBeat</span><h1>Документація</h1><p>Детальний опис усього, що є в InkBeat, і як це працює — з картинками.</p></header><section class="dc-sec" id="start-uk" data-sec="start"><div class="dc-num">01</div><h2>Початок роботи</h2><div class="dc-text"><p>InkBeat — безкоштовна музична студія для Windows, macOS і Linux. Вона розбирає готові пісні на доріжки й ноти, допомагає створювати біти й пісні з нуля, записувати вокал, зводити, мастерити, робити відео й перевіряти звук на дефекти. Усе працює на вашому комп'ютері: файли нікуди не надсилаються.</p>
+<h4>Встановлення</h4>
+<ol><li>Завантажте інсталятор на сторінці <a href="app.html#download">застосунку</a> й запустіть його.</li>
+<li>Під час першого запуску програма сама встановить потрібні компоненти. Це займає кілька хвилин і потребує інтернету.</li>
+<li>Далі InkBeat працює без інтернету. Він потрібен лише для оновлень і встановлення додаткових модулів.</li></ol>
+<h4>Вимоги</h4>
+<ul><li><b>Мінімум:</b> 4-ядерний процесор, 8 ГБ оперативної пам'яті, 5 ГБ на диску. Цього досить для редагування, бітів, запису, зведення й відео.</li>
+<li><b>Для нейромережевих модулів</b> (розбір пісні, генерація пісень, реставрація): бажано відеокарта NVIDIA від 4–6 ГБ. Без неї все працює на процесорі, але повільніше.</li></ul>
+<h4>Оновлення</h4>
+<p>Під час запуску InkBeat перевіряє нову версію й оновлюється сам. Якщо оновитися не вдалося, з'явиться причина й кнопка «Оновити зараз». Проєкти під час оновлення не зачіпаються. Вимкнути автооновлення можна в «Налаштування» → «Оновлення».</p></div></section><section class="dc-sec" id="home-uk" data-sec="home"><div class="dc-num">02</div><h2>Головний екран</h2><figure class="dc-fig"><img src="../public/app/home-uk.webp" alt="Головний екран InkBeat" loading="lazy" decoding="async" data-zoom /><figcaption>Головний екран InkBeat</figcaption></figure><div class="dc-text"><p>З головного екрана починається будь-яка робота:</p>
+<ul><li><b>Готова пісня</b> — один файл (MP3, WAV, FLAC…). Програма сама розділить його на доріжки й ноти.</li>
+<li><b>Готові стеми</b> — кілька файлів або папка з окремими доріжками. Найточніший результат.</li>
+<li><b>З нуля</b> — порожній проєкт зі своїм темпом і тональністю: MIDI-доріжки, запис і свої звуки.</li>
+<li><b>Створити пісню</b>, <b>Лончпад</b>, <b>Бітбокс-студія</b> — швидкий вхід у творчі інструменти.</li>
+<li><b>Проєкти</b> — усі збережені роботи з обкладинками, пошуком і відновленням.</li></ul>
+<p>Новачкам допомагає майстер «З чого почати»: кілька запитань — і програма відкриє потрібний інструмент із підказками. Довідка завжди під рукою: <kbd>F1</kbd>, а пошук будь-якої дії — <kbd>Ctrl</kbd>+<kbd>K</kbd>.</p></div></section><section class="dc-sec" id="split-uk" data-sec="split"><div class="dc-num">03</div><h2>Розбір пісні на доріжки й ноти</h2><figure class="dc-fig"><img src="../public/app/wizard-uk.webp" alt="Розбір пісні: вибір файлу й якості" loading="lazy" decoding="async" data-zoom /><figcaption>Розбір пісні: вибір файлу й якості</figcaption></figure><div class="dc-text"><p>InkBeat розділяє пісню на вокал, барабани, бас, гітару, клавішні й інше, а потім переводить кожну доріжку в MIDI-ноти. Заодно він визначає темп, сильні долі, тональність, акорди й структуру (вступ, куплет, приспів).</p>
+<h4>Як це працює</h4>
+<ol><li>Перетягніть пісню на головний екран або оберіть файл.</li>
+<li>Оберіть якість: <b>6 доріжок</b>, <b>4 · макс. якість</b> (найчистіше, повільніше) або <b>4 · швидко</b>.</li>
+<li>Натисніть «Розібрати». Прогрес видно вгорі; вікно можна згорнути.</li>
+<li>Відкриється редактор: кожну доріжку можна слухати як оригінал, як MIDI або разом.</li></ol>
+<p>Порада: якщо у вас є окремі стеми у WAV, обирайте «Готові стеми» — ноти вийдуть точнішими. Ролі доріжок визначаються за назвами файлів (Vocals, Drums, Bass…), але їх можна змінити вручну.</p></div></section><section class="dc-sec" id="editor-uk" data-sec="editor"><div class="dc-num">04</div><h2>Редактор проєкту</h2><figure class="dc-fig"><img src="../public/app/editor-uk.webp" alt="Редактор проєкту з таймлайном і мікшером" loading="lazy" decoding="async" data-zoom /><figcaption>Редактор проєкту з таймлайном і мікшером</figcaption></figure><div class="dc-text"><p>Редактор — серце програми. Зверху — назва проєкту, темп, тональність, розмір, довжина й позиція, а також бібліотека, історія, шумоприбирання, експертиза, відео й експорт. Нижче — панель відтворення й інструментів, таймлайн із доріжками, мікшер і права панель налаштувань.</p>
+<h4>Таймлайн і кліпи</h4>
+<ul><li><b>Вказівник</b> (<kbd>V</kbd>) — виділяти, переміщувати кліпи, тягнути краї (обрізання) і квадратики (фейди).</li>
+<li><b>Ніж</b> (<kbd>C</kbd>) — клік по кліпу розрізає його; <kbd>S</kbd> — розрізати по курсору.</li>
+<li>Сітка прилипання: такт, доля, 1/8, 1/16 або без сітки; <kbd>Alt</kbd> — тимчасово без сітки.</li>
+<li><kbd>Ctrl</kbd>+<kbd>D</kbd> — дублювати, <kbd>Delete</kbd> — видалити, <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> — скасувати й повторити.</li></ul>
+<h4>Доріжки</h4>
+<p>У кожної доріжки є кнопки M (без звуку), S (соло), перемикач «Оригінал / MIDI / Разом», лінія автоматизації (гучність, панорама, фільтр) і меню ⋯: дублювати, перейменувати, групувати, заморозити, видалити. Групи збирають кілька доріжок в один рядок зі спільною гучністю й шиною.</p>
+<h4>Компактний режим</h4>
+<p>Панель кнопок завжди вміщається по ширині: на вужчих екранах кнопки стають компактнішими, а ті, яким бракує місця, переходять у меню «⋯». Розміри панелей можна перетягувати, а готові розкладки є в меню «Вигляд».</p></div></section><section class="dc-sec" id="notes-uk" data-sec="notes"><div class="dc-num">05</div><h2>Ноти, гармонія й аранжування</h2><figure class="dc-fig"><img src="../public/app/pianoroll-uk.webp" alt="Редактор нот" loading="lazy" decoding="async" data-zoom /><figcaption>Редактор нот</figcaption></figure><div class="dc-text"><p><b>Редактор нот</b> (вкладка «Ноти» внизу) показує ноти доріжки на клавіатурі. Їх можна малювати, тягнути, змінювати довжину й силу натискання, квантувати, транспонувати, підтягувати до гами й перетворювати (інверсія, ретроград, гуманізація). MIDI-ефекти: арпеджіатор, акорди однією клавішею, ехо нот.</p>
+<p><b>Гармонія</b> — конструктор акордів, готові прогресії за жанром, підказки «що далі», заміна акорду й запис акомпанементу в пісню. <b>Генератор партій</b> створює басову лінію, барабани, арпеджіо або пад за акордами пісні — для всієї пісні чи однієї секції.</p>
+<p><b>Аранжувальник</b> показує графік енергії по секціях і поради, пропонує готові структури за жанром і вміє перетворити 4–8 тактів лупа на повну пісню з інтро, куплетами, приспівами й брейками.</p>
+<p><b>Ноти й таби:</b> партитура з програванням, експорт у MusicXML і PDF, таби для гітари й баса.</p></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/harmony-uk.webp" alt="Гармонія: акорди й прогресії" loading="lazy" decoding="async" data-zoom /><figcaption>Гармонія: акорди й прогресії</figcaption></figure><figure class="dc-fig"><img src="../public/app/arranger-uk.webp" alt="Аранжувальник" loading="lazy" decoding="async" data-zoom /><figcaption>Аранжувальник</figcaption></figure></div></section><section class="dc-sec" id="sounds-uk" data-sec="sounds"><div class="dc-num">06</div><h2>Звуки, семпли й жанрові набори</h2><figure class="dc-fig"><img src="../public/app/browser-uk.webp" alt="Браузер звуків" loading="lazy" decoding="async" data-zoom /><figcaption>Браузер звуків</figcaption></figure><div class="dc-text"><p><b>Браузер звуків</b> — усі звуки в одному місці: інструменти, барабанні набори, семпли, лупи, ваші файли й збережені пресети. Звук можна прослухати, перетягнути на доріжку, а луп — одразу підігнати під темп і тональність проєкту.</p>
+<h4>Жанрові набори InkBeat</h4>
+<p>18 жанрів: трап, дрилл, фонк, бум-бек, лоу-фай, R&amp;B, поп, хаус, техно, драм-н-бейс, регетон, афробіт, амапіано, етно-поп (з бандурою й сопілкою), синтвейв, рок, джаз, кіно. У кожному 56 звуків:</p>
+<ul><li>бочки, малі, клепи, хети, тарілки, перкусія, 808 і баси, вокальні чопи, акорд-стаби, райзери й переходи;</li>
+<li>19 лупів: ударні, хети, перкусія, бас, акорди, мелодії, арпеджіо, вокал, атмосфера й готовий біт;</li>
+<li>до кожного мелодичного лупа — MIDI-ноти, які можна змінювати.</li></ul>
+<p>Набори створюються самі у фоні після першого запуску, без інтернету, і вільні для будь-якого використання, зокрема комерційного.</p>
+<h4>Слайсер і свої семпли</h4>
+<p>Слайсер нарізає брейк чи луп на удари й розкладає їх по падах. Свої семпли й SF2/SFZ-бібліотеки додаються в «Бібліотеку». Підтримуються VST3-плагіни — вони працюють в окремому процесі, тож збій плагіна не зупинить програму.</p></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/packs-uk.webp" alt="Жанрові набори" loading="lazy" decoding="async" data-zoom /><figcaption>Жанрові набори</figcaption></figure><figure class="dc-fig"><img src="../public/app/slicer-uk.webp" alt="Слайсер брейків" loading="lazy" decoding="async" data-zoom /><figcaption>Слайсер брейків</figcaption></figure></div></section><section class="dc-sec" id="launchpad-uk" data-sec="launchpad"><div class="dc-num">07</div><h2>Лончпад</h2><figure class="dc-fig"><img src="../public/app/launchpad-uk.webp" alt="Лончпад із жанровим набором" loading="lazy" decoding="async" data-zoom /><figcaption>Лончпад із жанровим набором</figcaption></figure><div class="dc-text"><p>Сітка 8×8 падів для живої гри. Без контролера грайте мишею, пальцями на сенсорному екрані або клавіатурою: <kbd>1</kbd>–<kbd>8</kbd>, <kbd>Q</kbd>–<kbd>I</kbd>, <kbd>A</kbd>–<kbd>K</kbd>, <kbd>Z</kbd>–<kbd>,</kbd> — нижні ряди, із <kbd>Shift</kbd> — верхні, <kbd>F1</kbd>–<kbd>F8</kbd> — сцени, <kbd>Tab</kbd> — режим. Справжній Launchpad (X, Mini MK3, Pro MK3, MK2 та інші) і APC mini підключаються самі, з кольорами на кнопках.</p>
+<h4>Режими</h4>
+<ul><li><b>Сесія</b> — лупи в стовпцях; запуск перемикачем, перезапуском або утриманням.</li>
+<li><b>Барабани</b> — удари набору; <b>Ноти</b> — гра в ладі (20 ладів, зокрема український дорійський) з акордами й арпеджіатором.</li>
+<li><b>Секвенсор</b> з імовірністю кроків, <b>Мікшер</b> і <b>Ефекти</b>.</li></ul>
+<h4>Набори звуків на лончпаді</h4>
+<p>У розділі «Бібліотека звуків» оберіть жанровий набір — і він займе всі пади: лупи ударних, басу, акордів, мелодій і вокалу в «Сесії», справжні семпли в «Барабанах», 808 і дзвін по нотах угорі, звуки набору як інструмент у «Нотах». Правий клік по будь-якому паду — «Звук із бібліотеки InkBeat…»: луп можна поставити як звук або як ноти, що самі переходять у вашу тональність.</p>
+<p>«● Запис» зберігає виступ звуком і нотами: у проєкт, новий проєкт, WAV чи MIDI. <kbd>P</kbd> — «Захопити»: щойно зігране стає лупом.</p></div></section><section class="dc-sec" id="beatbox-uk" data-sec="beatbox"><div class="dc-num">08</div><h2>Бітбокс-студія і лупстанція</h2><figure class="dc-fig"><img src="../public/app/beatbox-uk.webp" alt="Бітбокс-студія" loading="lazy" decoding="async" data-zoom /><figcaption>Бітбокс-студія</figcaption></figure><div class="dc-text"><p>П'ять лупів, як на справжній лупстанції. Перший задає темп, інші записуються в такт і кратні йому. Кнопка лупа працює по колу: запис → грати → дописати шар → грати.</p>
+<ul><li><kbd>1</kbd>–<kbd>5</kbd> — кнопки лупів, <kbd>Q</kbd>–<kbd>T</kbd> — стоп, <kbd>A</kbd>–<kbd>G</kbd> — стерти, <kbd>Ctrl</kbd>+<kbd>Z</kbd> — скасувати шар, <kbd>Пробіл</kbd> — усі.</li>
+<li>Для кожного лупа — гучність, панорама, реверс, швидкість, разовий режим і ефект.</li>
+<li><b>Барабани з голосу</b> перетворюють бітбокс на справжні барабани або MIDI; <b>Живі барабани</b> — одразу під час гри.</li>
+<li>В «Абетці» розпізнавання навчається на ваших власних звуках, у «Налаштуваннях» затримка вимірюється автоматично.</li>
+<li>Будь-який луп чи звук із бібліотеки можна поставити на доріжку — він сам підженеться під темп записаного кола.</li></ul>
+<p>Сцени (<kbd>F1</kbd>–<kbd>F4</kbd>), метроном, ритм-гід, MIDI-педаль, автозбереження сесії, експорт зведення чи стемів.</p></div></section><section class="dc-sec" id="song-uk" data-sec="song"><div class="dc-num">09</div><h2>Студія пісень і пісня з одного рядка</h2><figure class="dc-fig"><img src="../public/app/songstudio-uk.webp" alt="Студія пісень: пісня з одного рядка" loading="lazy" decoding="async" data-zoom /><figcaption>Студія пісень: пісня з одного рядка</figcaption></figure><div class="dc-text"><p>Студія пісень створює музику на вашому комп'ютері: пісню з вокалом за вашим текстом, інструменталку, кавер на відкриту пісню в іншому стилі або перезапис виділеного фрагмента.</p>
+<h4>Пісня з одного рядка</h4>
+<ol><li>Опишіть пісню одним реченням: про що вона, настрій, жанр, голос. Наприклад: «сумна пісня про осінній Київ, інді-поп, жіночий вокал». Можна взяти готову ідею.</li>
+<li>Оберіть мову співу й тривалість.</li>
+<li><b>Скласти</b> — InkBeat напише текст із куплетами й приспівом, підбере стиль, темп і тональність і покаже все для правки. <b>Скласти й створити</b> — те саме, і одразу музика.</li>
+<li>Прослухайте результат, створіть ще варіант або «Відкрийте як проєкт» — пісня розкладеться на доріжки й ноти.</li></ol>
+<h4>Слабкий ноутбук — теж можна</h4>
+<p>Без потужної відеокарти все рахується на процесорі: текст складається приблизно 1–3 хвилини, музика — кілька хвилин на кожну хвилину пісні. Програма сама вибирає економний режим пам'яті, щоб вистачило навіть 8 ГБ. Для першої спроби поставте 30–60 секунд, закрийте браузер і згорніть вікно — про готовність прийде сповіщення.</p>
+<h4>Поради для тексту</h4>
+<ul><li>Позначки <code>[verse]</code>, <code>[chorus]</code>, <code>[bridge]</code> задають структуру.</li>
+<li>Короткі рядки співаються природніше; номер варіанта дозволяє повторити вдалий результат.</li>
+<li>Створюйте лише те, на що маєте право: не копіюйте чужі пісні й голоси.</li></ul></div></section><section class="dc-sec" id="vocal-uk" data-sec="vocal"><div class="dc-num">10</div><h2>Запис і вокал</h2><div class="dc-text"><ul><li><b>Запис</b> голосу чи інструмента поверх пісні: метроном, відлік, запис по колу й панч, дублі та збірка найкращих фрагментів.</li>
+<li><b>Вокальна студія:</b> автотюн, редактор висоти нот, графік висоти голосу, гармонайзер, де-есер, вирівнювання за часом, прибирання вдихів і клацань, вокал-райдер.</li>
+<li><b>Вокальна гармонія:</b> терції й квінти до основного голосу одним кліком.</li>
+<li><b>Майстерня тексту:</b> рими, наголоси в українських словах, склади в нотах, караоке з оцінкою, текст із голосу.</li>
+<li><b>Ідеї з телефона:</b> наведіть камеру на QR-код і надсилайте голосові ідеї чи текст через домашню Wi-Fi.</li></ul></div></section><section class="dc-sec" id="mix-uk" data-sec="mix"><div class="dc-num">11</div><h2>Зведення</h2><figure class="dc-fig"><img src="../public/app/mixer-uk.webp" alt="Мікшер" loading="lazy" decoding="async" data-zoom /><figcaption>Мікшер</figcaption></figure><div class="dc-text"><p>Мікшер показує всі канали, шини й Master. На кожному каналі — фейдер, панорама, M/S, посили на шини й ланцюжок ефектів: еквалайзер, компресор, ревер, дилей, сатурація, сайдчейн, лімітер та інші.</p>
+<h4>Помічник зведення</h4>
+<p>Помічник прослуховує кожну доріжку з її ефектами й пропонує конкретні кроки: стартовий баланс гучності, виріз частот, де інструмент перекриває вокал, зріз зайвого низу, сайдчейн для басу під бочку, спільний ревер на шині, лімітер на Master. Кожну пораду можна застосувати окремо або всі одразу. Після «Застосувати все» помічник сам перевіряє мікс ще раз і підрівнює баланс. Усе скасовується <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</p>
+<h4>Аналіз і перевірка</h4>
+<ul><li><b>Аналізатор:</b> спектр, гучність LUFS, пік, порівняння з референсом.</li>
+<li><b>EQ під референс</b> — підлаштовує тембр міксу під улюблену пісню.</li>
+<li><b>Перевірка міксу</b> — як звучатиме в моно, на телефоні, у навушниках, у машині; фаза й ширина стерео.</li></ul></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/assist-uk.webp" alt="Помічник зведення" loading="lazy" decoding="async" data-zoom /><figcaption>Помічник зведення</figcaption></figure></div></section><section class="dc-sec" id="master-uk" data-sec="master"><div class="dc-num">12</div><h2>Мастеринг і експорт</h2><figure class="dc-fig"><img src="../public/app/mastering-uk.webp" alt="Мастеринг одним кліком" loading="lazy" decoding="async" data-zoom /><figcaption>Мастеринг одним кліком</figcaption></figure><div class="dc-text"><p><b>Мастеринг одним кліком:</b> виберіть платформу (стрімінг −14 LUFS, Apple −16, соцмережі −11, клуб −9) і характер (нейтрально, тепліше, яскравіше, щільніше, ширше). Програма виміряє гучність і налаштує еквалайзер, компресор і лімітер на Master.</p>
+<p><b>Експорт:</b> готова пісня в MP3 і WAV, окремі доріжки (стеми), MIDI, семпли й звуковий гід. Проєкт можна відкрити в Reaper або будь-якій програмі з підтримкою DAWproject. Є також альбоми, дані релізу й обкладинка.</p></div></section><section class="dc-sec" id="video-uk" data-sec="video"><div class="dc-num">13</div><h2>Відеостудія</h2><figure class="dc-fig"><img src="../public/app/video-uk.webp" alt="Відеостудія" loading="lazy" decoding="async" data-zoom /><figcaption>Відеостудія</figcaption></figure><div class="dc-text"><p>Відео для TikTok, Reels, Shorts, YouTube чи Instagram прямо з проєкту. Кожен елемент — окремий шар: назва, субтитри, фото, відеокліпи, GIF, фігури, стікери, візуалізатор, прогрес. Їх можна тягнути на кадрі, змінювати розмір і поворот, налаштовувати шрифт (17 вбудованих або свій), колір, градієнт, контур, тінь, анімації появи й зникнення та ключові кадри. Субтитри синхронізуються натисканням пробілу. Готові шаблони: неон-шоу, класика, караоке, обкладинка, мінімал.</p></div></section><section class="dc-sec" id="forensic-uk" data-sec="forensic"><div class="dc-num">14</div><h2>Експертиза, реставрація й шумоприбирання</h2><figure class="dc-fig"><img src="../public/app/forensic-uk.webp" alt="Аудіоекспертиза" loading="lazy" decoding="async" data-zoom /><figcaption>Аудіоекспертиза</figcaption></figure><div class="dc-text"><p>Окреме вікно для глибокої перевірки готової пісні, стемів або доріжок проєкту. Кожна доріжка перевіряється на всю довжину: кліпінг і справжній пік, клацання й тріск, випадіння, гул 50/60 Гц, шипіння й фон, обрізана смуга кодека, протифаза, резонанси, надмірна компресія, помпування, відлуння, нестабільність висоти, протікання між стемами та інше. Кожна знахідка має пояснення, причину, вплив і спосіб виправлення.</p>
+<p>Реставрація: декліпінг, деклік, прибирання гулу, спектральне відновлення, шумоочищення й прибирання реверберації. Оригінальні файли ніколи не змінюються — зміни приймаються в проєкт окремо. Кнопка «Шум» на панелі відкриває швидке шумоприбирання будь-якої доріжки.</p></div></section><section class="dc-sec" id="ui-uk" data-sec="ui"><div class="dc-num">15</div><h2>Вікна, вкладки й гарячі клавіші</h2><figure class="dc-fig"><img src="../public/app/tabs-uk.webp" alt="Панель згорнутих вікон" loading="lazy" decoding="async" data-zoom /><figcaption>Панель згорнутих вікон</figcaption></figure><div class="dc-text"><ul><li><b>Згорнуті вікна</b> збираються в панель вкладок унизу — в один рядок, як у браузері. На вкладці видно значок роботи, відсотки й смужку прогресу; коли робота завершиться, вкладка підсвітиться зеленим і прийде сповіщення. Клік — розгорнути, × або середня кнопка миші — закрити, «Розгорнути всі» — повернути всі вікна.</li>
+<li><b>Плаваючі вікна:</b> будь-яку вкладку нижньої панелі можна перетягнути вгору, а діалоги відкріплюються кнопкою ⧉. Розкладки зберігаються в меню «Вигляд».</li>
+<li><b>Теми й кольори</b>, компактний режим, масштаб інтерфейсу (<kbd>Ctrl</kbd>+<kbd>+</kbd> / <kbd>Ctrl</kbd>+<kbd>−</kbd>).</li>
+<li><b>Гарячі клавіші</b> працюють за будь-якої розкладки: <kbd>Пробіл</kbd> — відтворення, <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>V</kbd>, <kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Delete</kbd>, <kbd>F1</kbd> — довідка, <kbd>F9</kbd> — мікшер, <kbd>F11</kbd> — на весь екран, <kbd>Ctrl</kbd>+<kbd>K</kbd> — пошук дій. Свої клавіші й MIDI learn налаштовуються.</li></ul></div></section><section class="dc-sec" id="modules-uk" data-sec="modules"><div class="dc-num">16</div><h2>Налаштування й додаткові модулі</h2><figure class="dc-fig"><img src="../public/app/settings-uk.webp" alt="Додаткові модулі" loading="lazy" decoding="async" data-zoom /><figcaption>Додаткові модулі</figcaption></figure><div class="dc-text"><p>Нейромережеві можливості встановлюються як додаткові модулі: «Налаштування» → «Додаткові модулі». Кожен безкоштовний, завантажується з офіційної сторінки автора й працює без інтернету після встановлення.</p>
+<table class="dc-table"><thead><tr><th>Модуль</th><th>Що робить</th><th>Розмір</th></tr></thead><tbody>
+<tr><td>Розбір пісні</td><td>Обчислювальний рушій і розділення на 6 доріжок</td><td>0,3–2,5 ГБ</td></tr>
+<tr><td>Генерація пісень</td><td>Пісні з вокалом, інструменталки, кавери, перезапис фрагмента</td><td>≈ 6,2 ГБ</td></tr>
+<tr><td>Пісня з одного рядка</td><td>Складає текст, стиль, темп і тональність з короткого опису</td><td>≈ 1,4 ГБ</td></tr>
+<tr><td>Студійний вокал</td><td>Найчистіше відділення голосу від музики</td><td>≈ 0,9 ГБ</td></tr>
+<tr><td>Музичне шумоочищення</td><td>Прибирає шипіння й фон, не зачіпаючи тембр</td><td>≈ 0,9 ГБ</td></tr>
+<tr><td>Прибирання реверберації</td><td>Робить запис «сухим»</td><td>≈ 0,9 ГБ</td></tr>
+<tr><td>Розпізнавання співу</td><td>Текст пісні з голосу</td><td>≈ 1,6 ГБ</td></tr>
+<tr><td>Синхронізація тексту</td><td>Розставляє рядки тексту в часі</td><td>≈ 0,5 ГБ</td></tr>
+<tr><td>Акомпанемент до мелодії</td><td>Бас, акорди й контрмелодії до вашої мелодії</td><td>≈ 1,5 ГБ</td></tr>
+<tr><td>Пошук звуків за описом</td><td>Знаходить семпл за словами («теплий пад»)</td><td>≈ 0,6 ГБ</td></tr>
+<tr><td>Точні ноти фортепіано</td><td>Ноти фортепіано з педаллю</td><td>≈ 0,2 ГБ</td></tr>
+<tr><td>Точні барабани</td><td>Розділення барабанів на бочку, малий, хети, тарілки</td><td>≈ 0,2 ГБ</td></tr>
+<tr><td>Точний ритм</td><td>Найточніший темп і сильні долі</td><td>≈ 0,1 ГБ</td></tr>
+<tr><td>Точна висота голосу</td><td>Висота голосу для тюну й нот</td><td>≈ 0,1 ГБ</td></tr>
+</tbody></table>
+<p>В інших розділах налаштувань — звук і затримка, MIDI, проєкти й резервні копії, розділення, звукові набори, VST-плагіни, оновлення, звіти про помилки, телефон і скидання.</p></div></section><section class="dc-sec" id="privacy-uk" data-sec="privacy"><div class="dc-num">17</div><h2>Конфіденційність і ліцензії</h2><div class="dc-text"><p>InkBeat не має облікових записів, реклами й аналітики. Ваші пісні, записи й проєкти нікуди не надсилаються. В інтернет програма звертається лише для оновлень, встановлення модулів і, якщо ви дозволите, надсилання звітів про помилки (без вмісту ваших файлів, з прибраним ім'ям користувача). Повні тексти: <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/LICENSE.txt" target="_blank" rel="noopener">умови використання</a>, <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/PRIVACY.txt" target="_blank" rel="noopener">політика конфіденційності</a>, <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">сторонні компоненти</a>.</p>
+<p>Музика, яку ви створюєте, належить вам. Звуки з жанрових наборів InkBeat можна використовувати у своїх треках, зокрема комерційно.</p></div></section><p class="dc-none" hidden>Нічого не знайдено. Спробуйте інше слово.</p></article></div>
+    <div class="dc-wrap" data-lang-block="en" hidden><aside class="dc-side"><div class="dc-side-in"><div class="dc-search"><input type="search" placeholder="Search the documentation…" data-search /></div><div class="dc-toc-h">Contents</div><ol class="dc-toc"><li><a href="#start" data-toc="start"><span>01</span>Getting started</a></li><li><a href="#home" data-toc="home"><span>02</span>Home screen</a></li><li><a href="#split" data-toc="split"><span>03</span>Splitting a song into tracks and notes</a></li><li><a href="#editor" data-toc="editor"><span>04</span>Project editor</a></li><li><a href="#notes" data-toc="notes"><span>05</span>Notes, harmony and arrangement</a></li><li><a href="#sounds" data-toc="sounds"><span>06</span>Sounds, samples and genre packs</a></li><li><a href="#launchpad" data-toc="launchpad"><span>07</span>Launchpad</a></li><li><a href="#beatbox" data-toc="beatbox"><span>08</span>Beatbox studio and loop station</a></li><li><a href="#song" data-toc="song"><span>09</span>Song studio and song from one line</a></li><li><a href="#vocal" data-toc="vocal"><span>10</span>Recording and vocals</a></li><li><a href="#mix" data-toc="mix"><span>11</span>Mixing</a></li><li><a href="#master" data-toc="master"><span>12</span>Mastering and export</a></li><li><a href="#video" data-toc="video"><span>13</span>Video studio</a></li><li><a href="#forensic" data-toc="forensic"><span>14</span>Forensics, restoration and noise removal</a></li><li><a href="#ui" data-toc="ui"><span>15</span>Windows, tabs and shortcuts</a></li><li><a href="#modules" data-toc="modules"><span>16</span>Settings and extra modules</a></li><li><a href="#privacy" data-toc="privacy"><span>17</span>Privacy and licences</a></li></ol><a class="dc-dl" href="app.html#download">Download InkBeat</a><a class="dc-back" href="app.html">← Back to the app page</a></div></aside><article class="dc-main"><header class="dc-head"><span class="dc-badge">InkBeat</span><h1>Documentation</h1><p>A detailed description of everything in InkBeat and how it works — with pictures.</p></header><section class="dc-sec" id="start-en" data-sec="start"><div class="dc-num">01</div><h2>Getting started</h2><div class="dc-text"><p>InkBeat is a free music studio for Windows, macOS and Linux. It splits finished songs into tracks and notes, helps you create beats and songs from scratch, record vocals, mix, master, make videos and check audio for defects. Everything runs on your computer: files are never uploaded.</p>
+<h4>Installation</h4>
+<ol><li>Download the installer from the <a href="app.html#download">app page</a> and run it.</li>
+<li>On first launch the app installs the components it needs. This takes a few minutes and needs the internet.</li>
+<li>After that InkBeat works offline. The internet is only needed for updates and extra modules.</li></ol>
+<h4>Requirements</h4>
+<ul><li><b>Minimum:</b> a 4-core processor, 8 GB of RAM, 5 GB of disk space. That is enough for editing, beats, recording, mixing and video.</li>
+<li><b>For neural modules</b> (song splitting, song generation, restoration): an NVIDIA graphics card with 4–6 GB is recommended. Without one everything runs on the processor, just slower.</li></ul>
+<h4>Updates</h4>
+<p>At launch InkBeat checks for a new version and updates itself. If an update fails, you see the reason and an “Update now” button. Projects are never touched by updates. Automatic updates can be turned off in Settings → Updates.</p></div></section><section class="dc-sec" id="home-en" data-sec="home"><div class="dc-num">02</div><h2>Home screen</h2><figure class="dc-fig"><img src="../public/app/home-en.webp" alt="InkBeat home screen" loading="lazy" decoding="async" data-zoom /><figcaption>InkBeat home screen</figcaption></figure><div class="dc-text"><p>Every task starts on the home screen:</p>
+<ul><li><b>Finished song</b> — one file (MP3, WAV, FLAC…). The app splits it into tracks and notes.</li>
+<li><b>Ready stems</b> — several files or a folder with separate tracks. The most accurate result.</li>
+<li><b>From scratch</b> — an empty project with your own tempo and key: MIDI tracks, recording and your own sounds.</li>
+<li><b>Create a song</b>, <b>Launchpad</b>, <b>Beatbox studio</b> — quick entry into the creative tools.</li>
+<li><b>Projects</b> — all saved work with covers, search and recovery.</li></ul>
+<p>Beginners get the “Where to start” wizard: a few questions and the app opens the right tool with hints. Help is always at hand: <kbd>F1</kbd>, and any action can be found with <kbd>Ctrl</kbd>+<kbd>K</kbd>.</p></div></section><section class="dc-sec" id="split-en" data-sec="split"><div class="dc-num">03</div><h2>Splitting a song into tracks and notes</h2><figure class="dc-fig"><img src="../public/app/wizard-en.webp" alt="Song analysis: choosing the file and quality" loading="lazy" decoding="async" data-zoom /><figcaption>Song analysis: choosing the file and quality</figcaption></figure><div class="dc-text"><p>InkBeat separates a song into vocals, drums, bass, guitar, keys and other, then converts each track into MIDI notes. It also detects the tempo, downbeats, key, chords and structure (intro, verse, chorus).</p>
+<h4>How it works</h4>
+<ol><li>Drop a song on the home screen or choose a file.</li>
+<li>Choose the quality: <b>6 tracks</b>, <b>4 · max quality</b> (cleanest, slower) or <b>4 · fast</b>.</li>
+<li>Press “Analyze”. Progress is shown at the top; the window can be minimized.</li>
+<li>The editor opens: every track can be heard as the original, as MIDI or both.</li></ol>
+<p>Tip: if you have separate WAV stems, choose “Ready stems” — the notes come out more accurate. Track roles are detected from file names (Vocals, Drums, Bass…) and can be changed by hand.</p></div></section><section class="dc-sec" id="editor-en" data-sec="editor"><div class="dc-num">04</div><h2>Project editor</h2><figure class="dc-fig"><img src="../public/app/editor-en.webp" alt="Project editor with timeline and mixer" loading="lazy" decoding="async" data-zoom /><figcaption>Project editor with timeline and mixer</figcaption></figure><div class="dc-text"><p>The editor is the heart of the app. At the top are the project name, tempo, key, time signature, length and position, plus the library, history, noise removal, forensics, video and export. Below are the playback and tool bar, the timeline with tracks, the mixer and the right-hand settings panel.</p>
+<h4>Timeline and clips</h4>
+<ul><li><b>Pointer</b> (<kbd>V</kbd>) — select, move clips, drag edges (trim) and squares (fades).</li>
+<li><b>Knife</b> (<kbd>C</kbd>) — click a clip to cut it; <kbd>S</kbd> — split at the playhead.</li>
+<li>Snap grid: bar, beat, 1/8, 1/16 or no grid; <kbd>Alt</kbd> — temporarily free.</li>
+<li><kbd>Ctrl</kbd>+<kbd>D</kbd> — duplicate, <kbd>Delete</kbd> — delete, <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> — undo and redo.</li></ul>
+<h4>Tracks</h4>
+<p>Each track has M (mute), S (solo), an “Original / MIDI / Both” switch, an automation lane (volume, pan, filter) and a ⋯ menu: duplicate, rename, group, freeze, delete. Groups fold several tracks into one row with a shared volume and bus.</p>
+<h4>Compact layout</h4>
+<p>The tool bar always fits the width: on narrower screens buttons become compact, and those that don't fit move into the “⋯” menu. Panel sizes can be dragged, and ready layouts are in the View menu.</p></div></section><section class="dc-sec" id="notes-en" data-sec="notes"><div class="dc-num">05</div><h2>Notes, harmony and arrangement</h2><figure class="dc-fig"><img src="../public/app/pianoroll-en.webp" alt="Note editor" loading="lazy" decoding="async" data-zoom /><figcaption>Note editor</figcaption></figure><div class="dc-text"><p>The <b>note editor</b> (the Notes tab at the bottom) shows a track's notes on a keyboard. You can draw, drag, change length and velocity, quantize, transpose, snap to a scale and transform (inversion, retrograde, humanize). MIDI effects: arpeggiator, one-key chords, note echo.</p>
+<p><b>Harmony</b> — a chord builder, ready progressions by genre, “what next” hints, chord substitution and recording accompaniment into the song. The <b>part generator</b> creates a bass line, drums, an arpeggio or a pad following the song's chords — for the whole song or one section.</p>
+<p>The <b>arranger</b> shows an energy graph by section with advice, offers ready structures by genre and can turn a 4–8 bar loop into a full song with an intro, verses, choruses and breaks.</p>
+<p><b>Scores and tabs:</b> sheet music with playback, export to MusicXML and PDF, guitar and bass tabs.</p></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/harmony-en.webp" alt="Harmony: chords and progressions" loading="lazy" decoding="async" data-zoom /><figcaption>Harmony: chords and progressions</figcaption></figure><figure class="dc-fig"><img src="../public/app/arranger-en.webp" alt="Arranger" loading="lazy" decoding="async" data-zoom /><figcaption>Arranger</figcaption></figure></div></section><section class="dc-sec" id="sounds-en" data-sec="sounds"><div class="dc-num">06</div><h2>Sounds, samples and genre packs</h2><figure class="dc-fig"><img src="../public/app/browser-en.webp" alt="Sound browser" loading="lazy" decoding="async" data-zoom /><figcaption>Sound browser</figcaption></figure><div class="dc-text"><p>The <b>sound browser</b> keeps every sound in one place: instruments, drum kits, samples, loops, your own files and saved presets. A sound can be previewed and dragged onto a track, and a loop is fitted to the project's tempo and key right away.</p>
+<h4>InkBeat genre packs</h4>
+<p>18 genres: trap, drill, phonk, boom bap, lo-fi, R&amp;B, pop, house, techno, drum &amp; bass, reggaeton, afrobeat, amapiano, ethno-pop (with bandura and sopilka), synthwave, rock, jazz, cinematic. Each has 56 sounds:</p>
+<ul><li>kicks, snares, claps, hats, cymbals, percussion, 808s and basses, vocal chops, chord stabs, risers and transitions;</li>
+<li>19 loops: drums, hats, percussion, bass, chords, melodies, arpeggios, vocals, atmosphere and a full beat;</li>
+<li>every melodic loop comes with editable MIDI notes.</li></ul>
+<p>The packs are created in the background after the first launch, offline, and are free for any use, including commercial.</p>
+<h4>Slicer and your own samples</h4>
+<p>The slicer cuts a break or loop into hits and maps them to pads. Your own samples and SF2/SFZ libraries go into the Library. VST3 plugins are supported and run in a separate process, so a crashing plugin won't stop the app.</p></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/packs-en.webp" alt="Genre packs" loading="lazy" decoding="async" data-zoom /><figcaption>Genre packs</figcaption></figure><figure class="dc-fig"><img src="../public/app/slicer-en.webp" alt="Break slicer" loading="lazy" decoding="async" data-zoom /><figcaption>Break slicer</figcaption></figure></div></section><section class="dc-sec" id="launchpad-en" data-sec="launchpad"><div class="dc-num">07</div><h2>Launchpad</h2><figure class="dc-fig"><img src="../public/app/launchpad-en.webp" alt="Launchpad with a genre pack" loading="lazy" decoding="async" data-zoom /><figcaption>Launchpad with a genre pack</figcaption></figure><div class="dc-text"><p>An 8×8 pad grid for live playing. Without a controller, play with the mouse, fingers on a touch screen or the keyboard: <kbd>1</kbd>–<kbd>8</kbd>, <kbd>Q</kbd>–<kbd>I</kbd>, <kbd>A</kbd>–<kbd>K</kbd>, <kbd>Z</kbd>–<kbd>,</kbd> — lower rows, with <kbd>Shift</kbd> — upper rows, <kbd>F1</kbd>–<kbd>F8</kbd> — scenes, <kbd>Tab</kbd> — mode. A real Launchpad (X, Mini MK3, Pro MK3, MK2 and others) and APC mini connect automatically, with colours on the buttons.</p>
+<h4>Modes</h4>
+<ul><li><b>Session</b> — loops in columns; launch as toggle, retrigger or hold.</li>
+<li><b>Drums</b> — the kit's hits; <b>Notes</b> — play in a scale (20 scales, including Ukrainian Dorian) with chords and an arpeggiator.</li>
+<li><b>Sequencer</b> with step probability, <b>Mixer</b> and <b>Effects</b>.</li></ul>
+<h4>Sound packs on the Launchpad</h4>
+<p>In the “Sound library” section pick a genre pack and it fills every pad: drum, bass, chord, melody and vocal loops in Session, real samples in Drums, 808 and bell by notes at the top, pack sounds as an instrument in Notes. Right-click any pad for “Sound from the InkBeat library…”: a loop can go on as audio or as notes that follow your key.</p>
+<p>“● Record” saves a performance as audio and notes: into the project, a new project, WAV or MIDI. <kbd>P</kbd> — “Capture”: what you just played becomes a loop.</p></div></section><section class="dc-sec" id="beatbox-en" data-sec="beatbox"><div class="dc-num">08</div><h2>Beatbox studio and loop station</h2><figure class="dc-fig"><img src="../public/app/beatbox-en.webp" alt="Beatbox studio" loading="lazy" decoding="async" data-zoom /><figcaption>Beatbox studio</figcaption></figure><div class="dc-text"><p>Five loops, like a real loop station. The first sets the tempo, the others record in time and in multiples of it. A loop button cycles: record → play → overdub → play.</p>
+<ul><li><kbd>1</kbd>–<kbd>5</kbd> — loop buttons, <kbd>Q</kbd>–<kbd>T</kbd> — stop, <kbd>A</kbd>–<kbd>G</kbd> — clear, <kbd>Ctrl</kbd>+<kbd>Z</kbd> — undo a layer, <kbd>Space</kbd> — all.</li>
+<li>Each loop has volume, pan, reverse, speed, one-shot mode and an effect.</li>
+<li><b>Drums from voice</b> turns beatboxing into real drums or MIDI; <b>Live drums</b> does it while you play.</li>
+<li>In the “Alphabet” the recognition learns from your own sounds; in Settings the latency is measured automatically.</li>
+<li>Any loop or sound from the library can go on a track and fits the tempo of the recorded cycle by itself.</li></ul>
+<p>Scenes (<kbd>F1</kbd>–<kbd>F4</kbd>), metronome, rhythm guide, MIDI pedal, session autosave, export of the mix or stems.</p></div></section><section class="dc-sec" id="song-en" data-sec="song"><div class="dc-num">09</div><h2>Song studio and song from one line</h2><figure class="dc-fig"><img src="../public/app/songstudio-en.webp" alt="Song studio: song from one line" loading="lazy" decoding="async" data-zoom /><figcaption>Song studio: song from one line</figcaption></figure><div class="dc-text"><p>The song studio creates music on your computer: a song with vocals from your lyrics, an instrumental, a cover of the open song in another style, or a rewrite of a selected fragment.</p>
+<h4>Song from one line</h4>
+<ol><li>Describe the song in one sentence: what it's about, mood, genre, voice. For example: “a sad song about an autumn city, indie pop, female vocals”. You can also pick a ready idea.</li>
+<li>Choose the vocal language and duration.</li>
+<li><b>Compose</b> — InkBeat writes lyrics with verses and a chorus, picks the style, tempo and key and shows everything for editing. <b>Compose &amp; create</b> — the same plus the music right away.</li>
+<li>Listen, make another take or “Open as project” — the song is split into tracks and notes.</li></ol>
+<h4>A weak laptop works too</h4>
+<p>Without a powerful graphics card everything runs on the processor: lyrics take about 1–3 minutes, the music several minutes per minute of song. The app picks a memory-saving mode by itself so even 8 GB is enough. For a first try choose 30–60 seconds, close the browser and minimize the window — you'll get a notification when it's ready.</p>
+<h4>Lyrics tips</h4>
+<ul><li>Tags <code>[verse]</code>, <code>[chorus]</code>, <code>[bridge]</code> set the structure.</li>
+<li>Short lines sing more naturally; the take number lets you repeat a good result.</li>
+<li>Only create what you have the right to: don't copy other people's songs and voices.</li></ul></div></section><section class="dc-sec" id="vocal-en" data-sec="vocal"><div class="dc-num">10</div><h2>Recording and vocals</h2><div class="dc-text"><ul><li><b>Record</b> voice or an instrument over the song: metronome, count-in, loop recording and punch-in, takes and comping the best parts.</li>
+<li><b>Vocal studio:</b> autotune, note pitch editor, voice pitch graph, harmonizer, de-esser, time alignment, breath and click removal, vocal rider.</li>
+<li><b>Vocal harmony:</b> thirds and fifths for the main voice in one click.</li>
+<li><b>Lyrics workshop:</b> rhymes, stress in Ukrainian words, syllables in notes, karaoke with a score, lyrics from voice.</li>
+<li><b>Ideas from your phone:</b> point the camera at a QR code and send voice ideas or text over your home Wi-Fi.</li></ul></div></section><section class="dc-sec" id="mix-en" data-sec="mix"><div class="dc-num">11</div><h2>Mixing</h2><figure class="dc-fig"><img src="../public/app/mixer-en.webp" alt="Mixer" loading="lazy" decoding="async" data-zoom /><figcaption>Mixer</figcaption></figure><div class="dc-text"><p>The mixer shows every channel, bus and the Master. Each channel has a fader, pan, M/S, sends to buses and an effect chain: EQ, compressor, reverb, delay, saturation, sidechain, limiter and more.</p>
+<h4>Mix assistant</h4>
+<p>The assistant listens to every track with its effects and suggests concrete steps: a starting volume balance, cutting frequencies where an instrument masks the vocal, removing excess low end, sidechain for bass under the kick, a shared reverb bus, a limiter on the Master. Each suggestion can be applied separately or all at once. After “Apply all” the assistant checks the mix again and re-levels the balance. Everything can be undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</p>
+<h4>Analysis and checks</h4>
+<ul><li><b>Analyzer:</b> spectrum, LUFS loudness, peak, reference comparison.</li>
+<li><b>Reference EQ</b> matches the mix's tone to a favourite song.</li>
+<li><b>Mix check</b> — how it sounds in mono, on a phone, in headphones, in a car; phase and stereo width.</li></ul></div><div class=dc-gallery><figure class="dc-fig"><img src="../public/app/assist-en.webp" alt="Mix assistant" loading="lazy" decoding="async" data-zoom /><figcaption>Mix assistant</figcaption></figure></div></section><section class="dc-sec" id="master-en" data-sec="master"><div class="dc-num">12</div><h2>Mastering and export</h2><figure class="dc-fig"><img src="../public/app/mastering-en.webp" alt="One-click mastering" loading="lazy" decoding="async" data-zoom /><figcaption>One-click mastering</figcaption></figure><div class="dc-text"><p><b>One-click mastering:</b> choose a platform (streaming −14 LUFS, Apple −16, social −11, club −9) and a character (neutral, warmer, brighter, denser, wider). The app measures the loudness and sets up the EQ, compressor and limiter on the Master.</p>
+<p><b>Export:</b> the finished song as MP3 and WAV, separate tracks (stems), MIDI, samples and a sound guide. The project can be opened in Reaper or any app that supports DAWproject. There are also albums, release data and a cover.</p></div></section><section class="dc-sec" id="video-en" data-sec="video"><div class="dc-num">13</div><h2>Video studio</h2><figure class="dc-fig"><img src="../public/app/video-en.webp" alt="Video studio" loading="lazy" decoding="async" data-zoom /><figcaption>Video studio</figcaption></figure><div class="dc-text"><p>Videos for TikTok, Reels, Shorts, YouTube or Instagram straight from the project. Every element is its own layer: title, subtitles, photos, video clips, GIFs, shapes, stickers, visualizer, progress. Drag them on the frame, resize and rotate, set the font (17 built-in or your own), colour, gradient, outline, shadow, in/out animations and keyframes. Subtitles are synced by tapping the space bar. Ready templates: neon show, classic, karaoke, cover, minimal.</p></div></section><section class="dc-sec" id="forensic-en" data-sec="forensic"><div class="dc-num">14</div><h2>Forensics, restoration and noise removal</h2><figure class="dc-fig"><img src="../public/app/forensic-en.webp" alt="Audio forensics" loading="lazy" decoding="async" data-zoom /><figcaption>Audio forensics</figcaption></figure><div class="dc-text"><p>A dedicated window for an in-depth check of a finished song, stems or project tracks. Every track is checked along its full length: clipping and true peak, clicks and crackle, dropouts, 50/60 Hz hum, hiss and background noise, codec band limits, phase inversion, resonances, over-compression, pumping, echo, pitch instability, bleed between stems and more. Every finding comes with an explanation, cause, impact and a way to fix it.</p>
+<p>Restoration: declipping, declicking, hum removal, spectral repair, denoising and dereverberation. Original files are never modified — changes are accepted into the project separately. The “Noise” button on the bar opens quick noise removal for any track.</p></div></section><section class="dc-sec" id="ui-en" data-sec="ui"><div class="dc-num">15</div><h2>Windows, tabs and shortcuts</h2><figure class="dc-fig"><img src="../public/app/tabs-en.webp" alt="Minimized windows bar" loading="lazy" decoding="async" data-zoom /><figcaption>Minimized windows bar</figcaption></figure><div class="dc-text"><ul><li><b>Minimized windows</b> gather in a tab bar at the bottom — in one row, like a browser. A tab shows a work icon, percentage and a progress strip; when the work finishes the tab lights up green and a notification appears. Click to restore, × or the middle mouse button to close, “Restore all” to bring every window back.</li>
+<li><b>Floating windows:</b> any tab of the bottom panel can be dragged up, and dialogs detach with the ⧉ button. Layouts are saved in the View menu.</li>
+<li><b>Themes and colours</b>, compact mode, interface zoom (<kbd>Ctrl</kbd>+<kbd>+</kbd> / <kbd>Ctrl</kbd>+<kbd>−</kbd>).</li>
+<li><b>Shortcuts</b> work with any keyboard layout: <kbd>Space</kbd> — play, <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>V</kbd>, <kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Delete</kbd>, <kbd>F1</kbd> — help, <kbd>F9</kbd> — mixer, <kbd>F11</kbd> — full screen, <kbd>Ctrl</kbd>+<kbd>K</kbd> — action search. Custom keys and MIDI learn are configurable.</li></ul></div></section><section class="dc-sec" id="modules-en" data-sec="modules"><div class="dc-num">16</div><h2>Settings and extra modules</h2><figure class="dc-fig"><img src="../public/app/settings-en.webp" alt="Extra modules" loading="lazy" decoding="async" data-zoom /><figcaption>Extra modules</figcaption></figure><div class="dc-text"><p>Neural features are installed as extra modules: Settings → Extra modules. Each is free, downloaded from its author's official page and works offline after installation.</p>
+<table class="dc-table"><thead><tr><th>Module</th><th>What it does</th><th>Size</th></tr></thead><tbody>
+<tr><td>Song analysis</td><td>Compute engine and 6-track separation</td><td>0.3–2.5 GB</td></tr>
+<tr><td>Song generation</td><td>Songs with vocals, instrumentals, covers, fragment rewrites</td><td>≈ 6.2 GB</td></tr>
+<tr><td>Song from one line</td><td>Composes lyrics, style, tempo and key from a short description</td><td>≈ 1.4 GB</td></tr>
+<tr><td>Studio vocals</td><td>The cleanest separation of voice from music</td><td>≈ 0.9 GB</td></tr>
+<tr><td>Music denoise</td><td>Removes hiss and background without touching the tone</td><td>≈ 0.9 GB</td></tr>
+<tr><td>Reverb removal</td><td>Makes a recording “dry”</td><td>≈ 0.9 GB</td></tr>
+<tr><td>Singing recognition</td><td>Lyrics from the voice</td><td>≈ 1.6 GB</td></tr>
+<tr><td>Lyrics sync</td><td>Places lyric lines in time</td><td>≈ 0.5 GB</td></tr>
+<tr><td>Melody accompaniment</td><td>Bass, chords and counter-melodies for your melody</td><td>≈ 1.5 GB</td></tr>
+<tr><td>Sound search by description</td><td>Finds a sample by words (“warm pad”)</td><td>≈ 0.6 GB</td></tr>
+<tr><td>Accurate piano notes</td><td>Piano notes with pedal</td><td>≈ 0.2 GB</td></tr>
+<tr><td>Accurate drums</td><td>Splits drums into kick, snare, hats, cymbals</td><td>≈ 0.2 GB</td></tr>
+<tr><td>Accurate rhythm</td><td>The most accurate tempo and downbeats</td><td>≈ 0.1 GB</td></tr>
+<tr><td>Accurate voice pitch</td><td>Voice pitch for tuning and notes</td><td>≈ 0.1 GB</td></tr>
+</tbody></table>
+<p>Other settings sections: audio and latency, MIDI, projects and backups, separation, sound packs, VST plugins, updates, error reports, phone and reset.</p></div></section><section class="dc-sec" id="privacy-en" data-sec="privacy"><div class="dc-num">17</div><h2>Privacy and licences</h2><div class="dc-text"><p>InkBeat has no accounts, ads or analytics. Your songs, recordings and projects are never uploaded. The app goes online only for updates, installing modules and, if you allow it, sending error reports (without the content of your files, with your user name removed). Full texts: <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/LICENSE.txt" target="_blank" rel="noopener">terms of use</a>, <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/PRIVACY.txt" target="_blank" rel="noopener">privacy policy</a>, <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener">third-party components</a>.</p>
+<p>The music you create belongs to you. Sounds from the InkBeat genre packs can be used in your tracks, including commercially.</p></div></section><p class="dc-none" hidden>Nothing found. Try another word.</p></article></div>
+  </main>
+  <button class="dc-top" type="button" aria-label="Угору">↑</button>
+  <div class="ap-lightbox" id="ap-lightbox" hidden><img alt="" /></div>
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-name gradient-text">INKBEAT</div>
+            <p class="footer-desc" data-i18n="footer.desc">
+              Музичний артист • Автор пісень • Автор текстів. Музика, яка
+              залишає слід.
+            </p>
+            <a href="mailto:inkbeat.mail@gmail.com" class="footer-email"
+              >inkbeat.mail@gmail.com</a
+            >
+          </div>
+          <div>
+            <div class="footer-col-title" data-i18n="footer.nav">Навігація</div>
+            <ul class="footer-links">
+              <li><a href="../index.html" data-i18n="nav.home">Головна</a></li>
+              <li><a href="about.html" data-i18n="nav.about">Про мене</a></li>
+              <li>
+                <a href="discography.html" data-i18n="nav.discography"
+                  >Дискографія</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" data-i18n="nav.contact">Контакти</a>
+              </li>
+              <li>
+                <a href="docs.html" data-i18n="appPage.docs">Документація</a>
+              </li>
+              <li>
+                <a href="master/index.html" data-i18n="nav.master">Інструменти</a>
+              </li>
+              <li>
+                <a data-i18n="nav.app" href="app.html">Застосунок</a>
+              </li>
+              <li>
+                <a href="master/video-to-audio.html" data-i18n="nav.videoAudio"
+                  >Video → Audio</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col-title" data-i18n="footer.socials">
+              Соцмережі
+            </div>
+            <ul class="footer-links footer-social-links">
+              <li>
+                <a
+                  href="https://open.spotify.com/artist/6hkNwIjIfDcMDp5AObEbO9"
+                  target="_blank"
+                  rel="noopener"
+                  >Spotify</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/_.inkbeat._/"
+                  target="_blank"
+                  rel="noopener"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/@1nkBeat12/shorts"
+                  target="_blank"
+                  rel="noopener"
+                  >YouTube</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@inkbeat_"
+                  target="_blank"
+                  rel="noopener"
+                  >TikTok</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://music.apple.com/ua/artist/inkbeat/1850263830?l=uk"
+                  target="_blank"
+                  rel="noopener"
+                  >Apple Music</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://soundcloud.com/akabbvwcbvle"
+                  target="_blank"
+                  rel="noopener"
+                  >SoundCloud</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © <span id="year"></span> InkBeat.
+            <span data-i18n="footer.rights">Всі права захищені.</span>
+          </p>
+          <p class="footer-copy">
+            <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/LICENSE.txt" target="_blank" rel="noopener" data-i18n="appPage.lic">Умови використання</a> ·
+            <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/PRIVACY.txt" target="_blank" rel="noopener" data-i18n="appPage.priv">Конфіденційність</a> ·
+            <a href="https://github.com/inkbeatstudio/InkBeat_studio/blob/main/THIRD_PARTY_NOTICES.txt" target="_blank" rel="noopener" data-i18n="appPage.tp">Сторонні компоненти</a>
+          </p>
+          <p class="footer-copy" data-i18n="footer.made">
+            Зроблено з ♥ в Україні
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/main.js"></script>
+    <script src="../js/docs.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
