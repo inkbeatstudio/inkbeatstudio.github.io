@@ -23,6 +23,12 @@
     let cur = secs[0];
     for (const s of secs) if (s.getBoundingClientRect().top < 140) cur = s;
     b.querySelectorAll('[data-toc]').forEach((a) => a.classList.toggle('on', cur && a.dataset.toc === cur.dataset.sec));
+    const on = b.querySelector('[data-toc].on'), box = b.querySelector('.dc-side-in');
+    if (on && box && box.scrollHeight > box.clientHeight && on !== spy.last) {
+      spy.last = on;
+      const r = on.getBoundingClientRect(), br = box.getBoundingClientRect();
+      if (r.top < br.top + 40 || r.bottom > br.bottom - 40) box.scrollTop += r.top - br.top - box.clientHeight / 3;
+    }
     document.querySelector('.dc-top').classList.toggle('on', scrollY > 900);
   }
   addEventListener('scroll', () => {

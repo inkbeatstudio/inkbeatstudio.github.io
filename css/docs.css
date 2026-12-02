@@ -60,3 +60,14 @@ mark.dc-hit { background: rgba(184,69,44,.35); color: inherit; border-radius: 3p
   .dc { padding-top: 90px; }
   .dc-table th:nth-child(2), .dc-table td:nth-child(2) { display: none; }
 }
+.dc-toc li.dc-toc-g { font-family: 'JetBrains Mono', monospace; font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brick); margin: 14px 0 4px 10px; }
+.dc-toc li.dc-toc-g:first-child { margin-top: 0; }
+.dc-part { margin: 70px 0 10px; padding: 34px 36px; border-radius: 20px; border: 1px solid rgba(141,132,196,.25); background: linear-gradient(135deg, rgba(141,132,196,.12), rgba(184,69,44,.06)); }
+.dc-part h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 800; margin-bottom: 10px; }
+.dc-part p { color: rgba(255,255,255,.66); font-size: 1.05rem; line-height: 1.7; max-width: 720px; }
+.dc-ref .dc-text dl { display: grid; grid-template-columns: minmax(170px, 230px) 1fr; gap: 12px 26px; margin: 0 0 12px; }
+.dc-ref .dc-text dt { color: var(--paper); font-weight: 600; }
+.dc-ref .dc-text dd { margin: 0; }
+.dc-text .kbd { display: inline-block; min-width: 1.7em; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: .78em; padding: 1px 6px; border-radius: 6px; border: 1px solid rgba(255,255,255,.18); border-bottom-width: 2px; background: var(--s200); color: var(--paper); line-height: 1.6; }
+.dc-body .nav-links a[href="docs.html"], .dc-body .mobile-menu a[href="docs.html"] { color: var(--paper); }
+@media (max-width: 700px) { .dc-ref .dc-text dl { grid-template-columns: 1fr; gap: 4px; } .dc-ref .dc-text dd { margin-bottom: 10px; } }
