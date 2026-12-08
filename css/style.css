@@ -619,6 +619,8 @@ footer::before {
 .footer-social-links a:hover { color: var(--brick) !important; }
 .footer-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 32px; border-top: 1px solid rgba(255,255,255,.05); }
 .footer-copy { color: rgba(255,255,255,.2); font-size: .75rem; }
+.footer-copy a { color: rgba(255,255,255,.45); text-decoration: none; }
+.footer-copy a:hover { color: var(--violet); }
 
 .page-header {
   padding-top: 160px;

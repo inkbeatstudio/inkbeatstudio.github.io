@@ -27,6 +27,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/app.css" />
+    <link rel="stylesheet" href="../css/apps.css" />
   </head>
   <body class="ap-body">
     <nav id="navbar">
@@ -48,8 +49,8 @@
           <a href="master/index.html" class="nav-order nav-master"
             ><span class="nav-master-dot"></span
             ><span data-i18n="nav.master">Інструменти</span></a
-          ><a class="nav-order nav-app active" href="app.html"><span class="nav-master-dot"></span
-            ><span data-i18n="nav.app">Застосунок</span></a>
+          ><a class="nav-order nav-app active" href="apps.html"><span class="nav-master-dot"></span
+            ><span data-i18n="nav.app">Застосунки</span></a>
         </div>
         <button class="burger">
           <svg
@@ -90,7 +91,7 @@
       <a href="master/index.html" class="nav-master" data-i18n="nav.master"
         >Інструменти</a
       >
-      <a class="nav-app" data-i18n="nav.app" href="app.html">Застосунок</a>
+      <a class="nav-app" data-i18n="nav.app" href="apps.html">Застосунки</a>
       <div class="mobile-lang-switch">
         <span class="lang-ua lang-toggle active" data-lang="uk">UA</span>
         <span class="lang-sep">|</span>
@@ -323,6 +324,17 @@
       </div>
     </div>
   </section>
+
+  <section class="apx-more">
+    <div class="container">
+      <div class="ap-head reveal">
+        <div class="ap-eyebrow"><span data-i18n="apps.moreEb">Інші застосунки InkBeat</span></div>
+        <h2 class="ap-h2"><span data-i18n-html="apps.moreT">Ще більше <span class="gradient-text">для твоєї музики</span></span></h2>
+      </div>
+      <div class="apx-more-grid"><a class="apx-mini reveal" href="dub-studio.html"><img class="apx-mini-shot" data-pshot="dub/dubbing" src="../public/dub/dubbing-uk.webp" alt="InkBeat Dub Studio" loading="lazy" decoding="async" width="1440" height="900"><div class="apx-mini-head"><img class="apx-icon sm" src="../public/apps/dub-icon.png" alt="" width="46" height="46"><div><h3><span data-i18n="apps.dubName">InkBeat Dub Studio</span></h3><span data-i18n="apps.dubTag">Студія дубляжу й озвучення</span></div></div><p><span data-i18n="apps.dubDesc">Запис реплік під відео з відліком і дублями, автопідготовка проєкту, сценарій і переклад, субтитри, мікшер, контроль якості й експорт.</span></p><div class="apx-mini-foot"><span class="ap-meta" style="margin:0"><span data-rel-ver="dub">Версія 0.5.1</span></span><span class="apx-mini-more"><span data-i18n="apps.more">Детальніше</span> →</span></div></a><a class="apx-mini reveal" href="promo-studio.html"><img class="apx-mini-shot" style="object-position:center" src="../public/promo/cover.webp" alt="InkBeat Promo Studio" loading="lazy" decoding="async" width="1200" height="630"><div class="apx-mini-head"><img class="apx-icon sm" src="../public/apps/promo-icon.png" alt="" width="46" height="46"><div><h3><span data-i18n="apps.promoName">InkBeat Promo Studio</span></h3><span data-i18n="apps.promoTag">Проморолики для музикантів</span></div></div><p><span data-i18n="apps.promoDesc">Вертикальні ролики 9:16 з твоєї пісні й обкладинки: 16 шаблонів, візуалізатори, караоке-текст, серії роликів і план просування.</span></p><div class="apx-mini-foot"><span class="ap-meta" style="margin:0"><span data-rel-ver="promo">Перший випуск — незабаром</span></span><span class="apx-mini-more"><span data-i18n="apps.more">Детальніше</span> →</span></div></a></div>
+      <p class="apx-more-all reveal"><a href="apps.html"><span data-i18n="apps.all">Усі застосунки</span> →</a></p>
+    </div>
+  </section>
   </main>
     <footer>
       <div class="container">
@@ -357,7 +369,7 @@
                 <a href="master/index.html" data-i18n="nav.master">Інструменти</a>
               </li>
               <li>
-                <a data-i18n="nav.app" href="app.html">Застосунок</a>
+                <a data-i18n="nav.app" href="apps.html">Застосунки</a>
               </li>
               <li>
                 <a href="master/video-to-audio.html" data-i18n="nav.videoAudio"
@@ -444,6 +456,7 @@
     <script src="../js/main.js"></script>
     <script src="../js/app-page.js"></script>
     <script src="../js/inkbeat-app.js"></script>
+    <script src="../js/app-release.js"></script>
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
