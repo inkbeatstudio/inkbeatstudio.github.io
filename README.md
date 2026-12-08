@@ -49,16 +49,13 @@
 
 Покладіть нові файли з тими самими назвами в `public/app/`: `editor`, `home`, `pianoroll`, `browser`, `slicer`, `arranger`, `harmony`, `mixer`, `mastering`, `settings`, `wizard` — кожен у двох мовах (`-uk.webp` і `-en.webp`).
 
-## InkBeat Dub Studio і InkBeat Promo Studio
+## Dub Studio і Promo Studio
 
-Кнопки завантаження беруть файли з останнього релізу відповідного репозиторію через GitHub API (`js/app-release.js`, об'єкт `APPS`):
+Посилання на завантаження й номер версії беруться з останнього релізу на GitHub (`js/app-release.js`):
 
-- Dub Studio (`inkbeatstudio/inkbeat-dub-studio`): `INKBEAT-DUB-STUDIO-Setup-X.Y.Z.exe`, `…-mac-arm64.dmg`, `…-mac-x64.dmg`, `…-linux-x86_64.AppImage`, `inkbeat-dub-studio_X.Y.Z_amd64.deb`, `INKBEAT-DUB-STUDIO-X.Y.Z.apk`. Якщо API недоступний, використовується версія з `fallback`.
-- Promo Studio (`inkbeatstudio/inkbeat-promo-studio`): `InkBeat-Promo-Studio-Setup-X.Y.Z.exe`, `…-Portable-X.Y.Z.zip`, `InkBeat-Promo-Studio-X.Y.Z.apk`. Поки релізу немає, кнопки показують «Скоро», а після першого релізу самі вмикаються.
+- Dub Studio — `inkbeatstudio/inkbeat-dub-studio`: Windows (`.exe`), macOS (`-mac-arm64.dmg`, `-mac-x64.dmg`), Linux (`.AppImage`, `.deb`), Android (`.apk`).
+- Promo Studio — `inkbeatstudio/inkbeat-promo-studio`: Windows (`Setup-….exe`, `Portable-….zip`), Android (`.apk`). Поки релізу немає, на кнопках написано «Скоро».
 
-Після нового релізу на сайті нічого міняти не треба. Варто лише оновити `fallback` для Dub Studio, щоб без доступу до API кнопки теж вели на нову версію.
+Після нового релізу на сайті нічого міняти не треба. Для Dub Studio в `js/app-release.js` є запасний номер версії (`fallback`) — його варто оновлювати, щоб кнопки працювали, навіть коли GitHub не відповідає.
 
-### Знімки екрана
-
-- Dub Studio: файли `public/dub/<назва>-uk.webp` і `-en.webp` для `dubbing`, `analysis`, `script`, `subtitles`, `timeline`, `mixer`, `qc`, `actions`, `export`, `phone`. Зняті з веб-збірки застосунку (демо-проєкт).
-- Promo Studio: справжніх знімків поки немає, на сторінці стоять схематичні ілюстрації (CSS), підписані як ілюстрації. Коли з'являться знімки, покладіть їх у `public/promo/` як `<назва>-uk.webp` / `-en.webp` і замініть ілюстрацію в розділі на `<img class="shot" data-pshot="promo/<назва>" …>`.
+Знімки екрана Dub Studio лежать у `public/dub/` (`dubbing`, `analysis`, `script`, `subtitles`, `timeline`, `mixer`, `qc`, `actions`, `export`, `phone`) у двох мовах: `-uk.webp` і `-en.webp`. Для Promo Studio знімки можна покласти в `public/promo/` з такими самими назвами.

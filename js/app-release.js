@@ -1,12 +1,3 @@
-/* Спільна логіка застосунків InkBeat Dub Studio і InkBeat Promo Studio:
-   версія й файли з GitHub Releases, кнопки завантаження під систему відвідувача,
-   знімки екрана потрібною мовою, збільшення знімків і блок «Що нового».
-   Розмітка:
-     data-rel="dub:win"        посилання на файл (win, mac, macIntel, linux, deb, android, portable, auto, all)
-     data-rel-ver="dub"        «Версія X» або «Скоро»
-     data-rel-state="promo"    отримує клас is-released / is-soon
-     img data-pshot="dub/mixer"  public/dub/mixer-uk.webp або -en.webp
-     data-rel-news="dub"       список новин з опису останнього релізу */
 (function () {
   'use strict';
 
@@ -27,7 +18,7 @@
     promo: {
       repo: 'inkbeatstudio/inkbeat-promo-studio',
       name: 'InkBeat Promo Studio',
-      fallback: null, // першого випуску ще немає: кнопки покажуть «Скоро», доки він не з'явиться
+      fallback: null,
       files: v => ({
         win: `InkBeat-Promo-Studio-Setup-${v}.exe`,
         portable: `InkBeat-Promo-Studio-Portable-${v}.zip`,
@@ -40,12 +31,12 @@
     uk: {
       win: 'Завантажити для Windows', mac: 'Завантажити для macOS', linux: 'Завантажити для Linux',
       android: 'Завантажити для Android', other: 'Завантажити', soon: 'Скоро',
-      version: v => `Версія ${v}`, soonVersion: 'Перший випуск — незабаром'
+      version: v => `Версія ${v}`, soonVersion: 'Windows і Android'
     },
     en: {
       win: 'Download for Windows', mac: 'Download for macOS', linux: 'Download for Linux',
       android: 'Download for Android', other: 'Download', soon: 'Coming soon',
-      version: v => `Version ${v}`, soonVersion: 'First release coming soon'
+      version: v => `Version ${v}`, soonVersion: 'Windows and Android'
     }
   };
 
@@ -173,7 +164,6 @@
       const items = (s && s.body ? s.body : '').split(/\r?\n/).map(x => x.trim())
         .filter(x => /^[-*•]\s+/.test(x)).slice(0, 10)
         .map(x => x.replace(/^[-*•]\s+/, '').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'));
-      // Описи релізів пишуться українською, тому англійською лишаються перекладені пункти зі сторінки
       if (items.length && lang() === 'uk') list.innerHTML = items.map(x => `<li>${TICK}<span>${esc(x)}</span></li>`).join('');
       else if (list.innerHTML !== list.dataset.static) {
         list.innerHTML = list.dataset.static;
